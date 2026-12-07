@@ -1,4 +1,4 @@
-# backstage-plugin-analytics
+# carmen-backstage-plugin-analytics
 
 Analytics plugin for [Carmen Blue Backstage](https://github.com/CarmenSoftware-organization/carmen-backstage).
 
@@ -8,7 +8,7 @@ registers `plugin.ts` in `src/plugins/registry.ts`.
 ## Install in the host
 
 ```bash
-git submodule add https://github.com/CarmenSoftware-organization/backstage-plugin-analytics.git src/plugins/analytics
+git submodule add https://github.com/CarmenSoftware-organization/carmen-backstage-plugin-analytics.git src/plugins/analytics
 ```
 
 The mount path must be exactly `src/plugins/analytics`: the plugin imports core
