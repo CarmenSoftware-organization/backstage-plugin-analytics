@@ -2,9 +2,9 @@ import React from 'react';
 import {
   Area, AreaChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from 'recharts';
-import { Card, CardContent, CardHeader, CardTitle } from '../../components/ui/card';
-import { useI18n } from '../../hooks/useI18n';
-import type { AnalyticsDaily } from '../../types';
+import { Card, CardContent, CardHeader, CardTitle } from '../../../../components/ui/card';
+import { useI18n } from '../../../../hooks/useI18n';
+import type { AnalyticsDaily } from '../../../../types';
 
 interface UsageChartProps {
   data: AnalyticsDaily[];

@@ -6,7 +6,7 @@
  * ถ้าใช้เที่ยงคืน UTC เป็นขอบ วันแรกกับวันสุดท้ายในกราฟจะโผล่มาไม่ครบวัน
  */
 
-import type { TFunction } from '../i18n/types';
+import type { TFunction } from '../../../i18n/types';
 
 /** ต้องตรงกับ ANALYTICS_TZ ฝั่ง backend */
 export const ANALYTICS_TZ = 'Asia/Bangkok';

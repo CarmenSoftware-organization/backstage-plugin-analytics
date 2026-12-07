@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { toast } from 'sonner';
-import applicationService from '../services/applicationService';
-import { parseApiError } from '../utils/errorParser';
-import { fetchAllPages } from '../utils/fetchAllPages';
+import applicationService from '../../../services/applicationService';
+import { parseApiError } from '../../../utils/errorParser';
+import { fetchAllPages } from '../../../utils/fetchAllPages';
 
 export interface FilterOption {
   value: string;

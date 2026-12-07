@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
-import { Input } from '../ui/input';
-import { Label } from '../ui/label';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../ui/select';
+import { Input } from '../../../components/ui/input';
+import { Label } from '../../../components/ui/label';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../../components/ui/select';
 import {
   customRange, presetRange, rangeSpanDays, todayInTz, ymdInTz,
   ANALYTICS_TZ, MAX_RANGE_DAYS, RANGE_PRESET_DAY_VALUES, getRangePresets, type DateRange,
-} from '../../utils/analyticsRange';
-import { useI18n } from '../../hooks/useI18n';
-import type { Lang } from '../../i18n/types';
+} from '../utils/analyticsRange';
+import { useI18n } from '../../../hooks/useI18n';
+import type { Lang } from '../../../i18n/types';
 
 interface DateRangeFilterProps {
   value: DateRange;

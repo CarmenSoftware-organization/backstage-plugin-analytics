@@ -1,11 +1,11 @@
-import api from './api';
+import api from '../../../services/api';
 import type {
   ActivityEvent,
   AnalyticsFilterParams,
   AnalyticsOverview,
   ApiListResponse,
   PaginateParams,
-} from '../types';
+} from '../../../types';
 
 /** ตัดคีย์ที่ไม่มีค่าออก เพื่อไม่ให้ส่ง `bu_code=` เปล่า ๆ ไปให้ backend ตีความ */
 const toQuery = (params: Record<string, unknown>): string => {

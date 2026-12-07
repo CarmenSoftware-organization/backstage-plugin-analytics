@@ -1,9 +1,9 @@
 import React from 'react';
-import { Card, CardContent } from '../../components/ui/card';
-import { Skeleton } from '../../components/ui/skeleton';
-import { useI18n } from '../../hooks/useI18n';
-import type { TKey } from '../../i18n/types';
-import type { AnalyticsSummary } from '../../types';
+import { Card, CardContent } from '../../../../components/ui/card';
+import { Skeleton } from '../../../../components/ui/skeleton';
+import { useI18n } from '../../../../hooks/useI18n';
+import type { TKey } from '../../../../i18n/types';
+import type { AnalyticsSummary } from '../../../../types';
 
 interface StatCardsProps {
   summary?: AnalyticsSummary;
