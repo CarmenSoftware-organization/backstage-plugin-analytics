@@ -1,6 +1,6 @@
 import { lazy } from 'react';
 import { BarChart3, MousePointerClick } from 'lucide-react';
-import type { BackstagePlugin } from '../types';
+import type { BackstagePlugin } from '@carmen/backstage-plugin-sdk';
 
 /**
  * Analytics plugin — สถิติการใช้งานและรายการ activity event
@@ -12,7 +12,7 @@ import type { BackstagePlugin } from '../types';
 const analyticsPlugin: BackstagePlugin = {
   id: 'analytics',
   name: 'Analytics',
-  version: '1.0.0',
+  version: '1.0.1',
   routes: [
     {
       path: '/analytics',

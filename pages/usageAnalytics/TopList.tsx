@@ -1,5 +1,5 @@
 import React from 'react';
-import { Card, CardContent, CardHeader, CardTitle } from '../../../../components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@carmen/backstage-plugin-sdk/ui';
 
 export interface TopListItem {
   key: string;

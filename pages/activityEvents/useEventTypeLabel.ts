@@ -1,5 +1,5 @@
 import { useCallback } from 'react';
-import { useI18n } from '../../../../hooks/useI18n';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
 
 /**
  * ป้ายชนิดเหตุการณ์ที่ผู้ใช้อ่าน — คืนคำแปลจากคีย์ชุดเดียวกับที่ dropdown ของตัวกรองใช้
