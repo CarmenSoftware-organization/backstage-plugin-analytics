@@ -1,11 +1,17 @@
 import React from 'react';
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '../../../../components/ui/sheet';
-import { Button } from '../../../../components/ui/button';
-import { Badge } from '../../../../components/ui/badge';
-import { JsonViewer } from '../../../../components/ui/json-viewer';
-import { useI18n } from '../../../../hooks/useI18n';
+import {
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetHeader,
+  SheetTitle,
+  Button,
+  Badge,
+  JsonViewer,
+} from '@carmen/backstage-plugin-sdk/ui';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import type { ActivityEvent } from '@carmen/backstage-plugin-sdk/types';
 import { useEventTypeLabel } from './useEventTypeLabel';
-import type { ActivityEvent } from '../../../../types';
 
 interface EventDetailSheetProps {
   event: ActivityEvent | null;

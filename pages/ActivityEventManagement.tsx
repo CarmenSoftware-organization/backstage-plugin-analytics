@@ -2,36 +2,54 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom';
 import { Download, Eye, MousePointerClick, SlidersHorizontal, X } from 'lucide-react';
 import { toast } from 'sonner';
-import Layout from '../../../components/Layout';
-import { PageHeader } from '../../../components/PageHeader';
-import { Button } from '../../../components/ui/button';
-import { Badge } from '../../../components/ui/badge';
-import { Card, CardContent } from '../../../components/ui/card';
-import { Input } from '../../../components/ui/input';
-import { Label } from '../../../components/ui/label';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../../components/ui/select';
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from '../../../components/ui/sheet';
-import { DataTable } from '../../../components/ui/data-table';
-import { TableSkeleton } from '../../../components/TableSkeleton';
-import { EmptyState } from '../../../components/EmptyState';
-import { SearchInput } from '../../../components/SearchInput';
-import { BusinessUnitCodePicker, useBusinessUnitByCode } from '../../../components/BusinessUnitCodePicker';
-import type { BusinessUnitOption } from '../../../hooks/useBusinessUnitSearch';
-import { DevDebugSheet } from '../../../components/ui/dev-debug-sheet';
+import {
+  Layout,
+  PageHeader,
+  Button,
+  Badge,
+  Card,
+  CardContent,
+  Input,
+  Label,
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+  DataTable,
+  TableSkeleton,
+  EmptyState,
+  SearchInput,
+  BusinessUnitCodePicker,
+  useBusinessUnitByCode,
+  DevDebugSheet,
+  useGlobalShortcuts,
+} from '@carmen/backstage-plugin-sdk/ui';
+import {
+  type BusinessUnitOption,
+  useDebouncedValue,
+  useI18n,
+} from '@carmen/backstage-plugin-sdk/hooks';
+import {
+  parseApiError,
+  generateCSV,
+  downloadCSV,
+  readStoredPerpage,
+} from '@carmen/backstage-plugin-sdk/utils';
+import type { ActivityEvent } from '@carmen/backstage-plugin-sdk/types';
 import { DateRangeFilter } from '../components/DateRangeFilter';
 import { EventDetailSheet } from './activityEvents/EventDetailSheet';
 import { useEventTypeLabel } from './activityEvents/useEventTypeLabel';
-import { useGlobalShortcuts } from '../../../components/KeyboardShortcuts';
-import { useDebouncedValue } from '../../../hooks/useDebouncedValue';
 import { optionLabel, useAnalyticsFilterOptions } from '../hooks/useAnalyticsFilterOptions';
 import analyticsService from '../services/analyticsService';
 import { presetRange, type DateRange } from '../utils/analyticsRange';
-import { parseApiError } from '../../../utils/errorParser';
-import { generateCSV, downloadCSV } from '../../../utils/csvExport';
-import { useI18n } from '../../../hooks/useI18n';
-import type { ActivityEvent } from '../../../types';
 import type { ColumnDef } from '@tanstack/react-table';
-import { readStoredPerpage } from '../../../utils/pageRange';
 
 const fmt = (v?: string) => {
   if (!v) return '-';

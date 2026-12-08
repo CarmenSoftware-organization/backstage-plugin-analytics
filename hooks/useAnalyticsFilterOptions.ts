@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react';
 import { toast } from 'sonner';
-import applicationService from '../../../services/applicationService';
-import { parseApiError } from '../../../utils/errorParser';
-import { fetchAllPages } from '../../../utils/fetchAllPages';
+import { applicationService } from '@carmen/backstage-plugin-sdk/api';
+import { parseApiError, fetchAllPages } from '@carmen/backstage-plugin-sdk/utils';
 
 export interface FilterOption {
   value: string;

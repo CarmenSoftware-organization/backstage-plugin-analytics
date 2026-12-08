@@ -1,13 +1,19 @@
 import React, { useState } from 'react';
-import { Input } from '../../../components/ui/input';
-import { Label } from '../../../components/ui/label';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../../components/ui/select';
+import {
+  Input,
+  Label,
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@carmen/backstage-plugin-sdk/ui';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import type { Lang } from '@carmen/backstage-plugin-sdk/i18n';
 import {
   customRange, presetRange, rangeSpanDays, todayInTz, ymdInTz,
   ANALYTICS_TZ, MAX_RANGE_DAYS, RANGE_PRESET_DAY_VALUES, getRangePresets, type DateRange,
 } from '../utils/analyticsRange';
-import { useI18n } from '../../../hooks/useI18n';
-import type { Lang } from '../../../i18n/types';
 
 interface DateRangeFilterProps {
   value: DateRange;
